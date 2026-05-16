@@ -1,0 +1,92 @@
+.pcor{
+    color: blue; 
+    background-color: yellow;
+}
+
+.fonte1{
+     font-weight: bold;
+}
+
+.fonte2{
+    font-style: italic;
+}
+
+.esquerda{
+    text-align: left;
+}
+
+.direita{
+    text-align: right;
+}
+
+.centralizado{
+    text-align: center;
+}
+
+.justificado{
+     text-align: justify;
+}
+
+.textoMai{
+    text-transform: uppercase;
+}
+
+.textoMin{
+    text-transform: lowercase;
+}
+
+.textoCap{
+    text-transform: capitalize;
+}
+
+.textoSub{
+    text-decoration: underline;
+}
+
+.textoRisc{
+    text-decoration: line-through;
+}
+
+.textoDec{
+    text-decoration: none;
+}
+
+.p1{
+    line-height: 5px;
+}
+
+.p2{
+    letter-spacing: 4px ;
+}
+
+.p3{
+    word-spacing: 5px;
+}
+
+.bloco2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    width: 80%;
+    color: rgb(150, 70, 170);
+    background-color: rgb(160, 200, 235);
+}
+
+.personalizado1{
+    text-transform: lowercase;
+    text-align: center;
+    background-color: rgb(98, 172, 110);
+}
+
+.personalizado2{
+    font-style: italic;
+    font-size: 25px;
+    line-height: 1.7;
+}
+
+.personalizado3{
+    background-color: aquamarine;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.9;
+}
+
